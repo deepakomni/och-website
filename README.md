@@ -5,22 +5,19 @@ Plain HTML, CSS and JavaScript. No build step and nothing to install. Open `inde
 | Page | File |
 | --- | --- |
 | Home | `index.html` |
-| Savings calculator and price lists | `savings.html` |
+| Surgical savings and item list | `savings.html` |
 | Disruption support | `disruption-support.html` |
 | Questions | `questions.html` |
-| Contact | `contact.html` |
+| Contact, quote request | `contact.html`, `quote.html` |
 | Quality assurance | `quality-assurance.html` |
-| Excess inventory | `excess-inventory.html` |
-| Insights (list, plus one file per article) | `insights/` |
+| Product pages | `da-vinci-*.html`, `ethicon-surgical-products.html`, `medtronic-covidien-surgical-products.html` |
+| Copilot, company facts, advisor tips, testimonials | `copilot.html`, `facts.html`, `advisor-tips.html`, `testimonials.html` |
 | Privacy policy, SMS terms | `privacy/`, `sms-terms/` |
 | Page not found | `404.html` |
 
-- `css/style.css`: styles for every page except privacy, SMS terms and 404, which carry their own.
-- `js/`: `site.js` (menu, scrolling) and `request-form.js` (forms) load on every main page. `home.js`, `calculator.js` and `insight.js` load where needed.
-- `js/videos.js`: paste YouTube video IDs here.
-- The header, footer and request window are repeated in each page, so change them in every file.
+- `css/style.css`: styles for every page.
+- `js/site.js`: menu, item search and requests.
+- `docs/`, `fonts/`, `img/`, `video/`: downloads and media.
+- The header and footer are repeated in each page, so change them in every file.
 
-## Forms
-
-There is no server here, so forms open a pre-filled email in the visitor's email app, and the visitor attaches any file themselves. To send from the page, set `ENDPOINT` in `js/request-form.js`.
-# och-website
+Requests open a pre-filled email in the visitor's email app.
